@@ -1,7 +1,6 @@
 // tailwind.config.js
 
 import { primaryColor, secondaryColor } from "./src/styles/Var.js";
-
 export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
